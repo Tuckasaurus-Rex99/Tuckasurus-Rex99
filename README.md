@@ -1,8 +1,8 @@
 # Hello, I'm John Tucker
-<a href="www.linkedin.com/in/john-e-tucker-198s7"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/john-e-tucker-198s7/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 
-Cybersecurity-focused professional and U.S. Marine Corps veteran who passed the CompTIA Security+ exam on October 17, 2026. Hands-on training in SOC operations, SIEM monitoring, threat detection, incident response, vulnerability assessment, penetration testing, cloud security, and scripting. Brings 10+ years of security operations, risk awareness, incident documentation, and team leadership experience.
+I am a Cybersecurity-focused professional and U.S. Marine Corps veteran who passed the CompTIA Security+ exam on October 17, 2026. Hands-on training in SOC operations, SIEM monitoring, threat detection, incident response, vulnerability assessment, penetration testing, cloud security, and scripting. Brings 10+ years of security operations, risk awareness, incident documentation, and team leadership experience.
 
 ## Objective
 
@@ -14,7 +14,10 @@ My journey in Information Technology has led me to develop a passion for Cyberse
 |-----------------------------------------------|----------------------------|
 | 
 
-## Tools
+### Tools
+<div>
+    
+</div>
 
 ### Network & Monitoring
 <div>
@@ -69,9 +72,12 @@ My journey in Information Technology has led me to develop a passion for Cyberse
     <img src="https://img.shields.io/badge/-FTK_Imager-2C3E50?&style=for-the-badge&logo=files&logoColor=white" />
 </div>
 
-### Certifications
+### Degree & Certifications
 <div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
+    <img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
+    <img src="https://img.shields.io/badge/-American_InterContinental_University-003B70?&style=for-the-badge&logo=bookstack&logoColor=white" />
+    <img src="https://img.shields.io/badge/-RapidAscent-005A9C?&style=for-the-badge&logo=bookstack&logoColor=white" />
+    <img src="https://img.shields.io/badge/-CityU-003B70?&style=for-the-badge&logo=bookstack&logoColor=white" />
 </div>
 
 ### Projects
