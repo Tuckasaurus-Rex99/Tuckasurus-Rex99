@@ -82,4 +82,4 @@ My journey in Information Technology has led me to develop a passion for Cyberse
 
 ### Projects
 - Space Agency
-- SIEM Project
+- Network Vulnerability Scanner
