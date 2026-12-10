@@ -12,7 +12,7 @@ My journey in Information Technology has led me to develop a passion for Cyberse
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| Space Agency                                  | <a href=https://github.com/Tuckasaurus-Rex99/Space-Agency > Travel Agency</a>                             |
+| Space Agency                                  | <a href=https://github.com/Tuckasaurus-Rex99/Travel-Agency > Travel Agency</a>                             |
 | Vulnerability Scanner                         | <a href=https://github.com/Tuckasaurus-Rex99/Vulnerability-Scanner/blob/main/README.md > Vulnerability Scanner</a> |
 
 ### Tools
@@ -82,5 +82,5 @@ My journey in Information Technology has led me to develop a passion for Cyberse
 </div>
 
 ### Projects
-- <a href= https://github.com/Tuckasaurus-Rex99/Space-Agency > Travel Agency</a>
+- <a href= https://github.com/Tuckasaurus-Rex99/Travel-Agency > Travel Agency</a>
 - <a href= https://github.com/Tuckasaurus-Rex99/Vulnerability-Scanner/blob/main/README.md > Vulnerability Scanner</a>
